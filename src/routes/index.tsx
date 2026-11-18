@@ -1,9 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, MessageSquareText, Sparkles } from "lucide-react";
 
-import car from "@/assets/detailed-car-headlight.jpg.asset.json";
+import car from "@/assets/detailed-car-hero.jpg";
 import foamWash from "@/assets/foam-wash.jpg";
-import interior from "@/assets/interior-detailing.jpg";
+import interior from "@/assets/interior-care.jpg";
 import paint from "@/assets/paint-correction.jpg";
 import { QuoteCta } from "@/components/site/quote-cta";
 import { Button } from "@/components/ui/button";
@@ -70,10 +70,10 @@ function Index() {
             <div className="absolute -inset-4 rounded-[2rem] bg-gold-gradient opacity-40 blur-2xl" aria-hidden />
             <div className="relative overflow-hidden rounded-[1.75rem] border border-gold/60 shadow-gold">
               <img
-                src={car.url}
-                alt="Close-up of a freshly detailed car with a gleaming headlight"
-                width={420}
-                height={731}
+                src={car}
+                alt="Close-up of a freshly detailed champagne-gold car with water beading on the paint"
+                width={1024}
+                height={1280}
                 className="aspect-[4/5] w-full object-cover object-center"
               />
             </div>
@@ -141,7 +141,7 @@ function Index() {
           <div className="grid gap-5 md:grid-cols-3">
             {[
               { src: foamWash, alt: "Snow foam sliding off a car during a hand wash", label: "Hand wash" },
-              { src: interior, alt: "Leather car seat being cleaned with a soft brush", label: "Interior care" },
+              { src: interior, alt: "Cream leather car seat with a detailing brush, microfibre cloth and leather cleaner", label: "Interior care" },
               { src: paint, alt: "Car bonnet being machine polished to a mirror shine", label: "Paint correction" },
             ].map((g) => (
               <figure key={g.label} className="relative overflow-hidden rounded-2xl shadow-soft">
