@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+<!-- AGENT-MEMORY:BEGIN -->
+- Business data (services list, contact, quote mailto builder) lives in `src/lib/business.ts`; pages read from it so services stay in one place.
+- Quote form has no backend: it validates with zod and opens a prefilled `mailto:` to the business email — swap for a server function if storage/auto-email is added.
+- Brand colours are tokens in `src/styles.css` (ink, gold, gold-deep, bronze, champagne) plus gradient utilities; use them instead of raw colours.
+<!-- AGENT-MEMORY:END -->
