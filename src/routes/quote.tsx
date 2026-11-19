@@ -3,7 +3,7 @@ import { CheckCircle2, Mail, MapPin } from "lucide-react";
 import { useState, type FormEvent, type ReactNode } from "react";
 import { z } from "zod";
 
-import foamWash from "@/assets/foam-wash.jpg";
+import foamWash from "@/assets/snow-foam-wash.jpg.asset.json";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -111,8 +111,8 @@ function QuotePage() {
             </p>
           </div>
           <img
-            src={foamWash}
-            alt="Snow foam on a car during a hand wash"
+            src={foamWash.url}
+            alt="Snow foam dripping off a black SUV on a driveway during a pre-wash"
             width={1280}
             height={960}
             loading="lazy"

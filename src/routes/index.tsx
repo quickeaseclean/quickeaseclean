@@ -2,9 +2,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, MessageSquareText, Sparkles } from "lucide-react";
 
 import car from "@/assets/detailed-car-hero.jpg";
-import foamWash from "@/assets/foam-wash.jpg";
+import foamWash from "@/assets/snow-foam-wash.jpg.asset.json";
 import interior from "@/assets/interior-care.jpg";
-import paint from "@/assets/paint-correction.jpg";
+import paint from "@/assets/paint-correction-work.jpg.asset.json";
 import { QuoteCta } from "@/components/site/quote-cta";
 import { Button } from "@/components/ui/button";
 import { BUSINESS, SERVICES } from "@/lib/business";
@@ -140,9 +140,9 @@ function Index() {
         <div className="mx-auto max-w-6xl">
           <div className="grid gap-5 md:grid-cols-3">
             {[
-              { src: foamWash, alt: "Snow foam sliding off a car during a hand wash", label: "Hand wash" },
+              { src: foamWash.url, alt: "Snow foam dripping off a black SUV on a driveway during a pre-wash", label: "Hand wash" },
               { src: interior, alt: "Cream leather car seat with a detailing brush, microfibre cloth and leather cleaner", label: "Interior care" },
-              { src: paint, alt: "Car bonnet being machine polished to a mirror shine", label: "Paint correction" },
+              { src: paint.url, alt: "A polishing machine buffing the hood of a white car during paint correction", label: "Paint correction" },
             ].map((g) => (
               <figure key={g.label} className="relative overflow-hidden rounded-2xl shadow-soft">
                 <img
