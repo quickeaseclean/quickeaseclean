@@ -8,6 +8,13 @@ export const BUSINESS = {
   motto: "Driven by Detail.",
 } as const;
 
+/** Social media pages shown in the footer. */
+export const SOCIALS = [
+  { name: "Facebook", url: "https://www.facebook.com/quickeaseclean" },
+  { name: "Instagram", url: "https://www.instagram.com/quickeaseclean" },
+  { name: "TikTok", url: "https://www.tiktok.com/@quickeaseclean" },
+] as const;
+
 export type Service = {
   slug: string;
   name: string;

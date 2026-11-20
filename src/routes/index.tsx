@@ -3,7 +3,7 @@ import { ArrowRight, CalendarCheck, MessageSquareText, Sparkles } from "lucide-r
 
 import car from "@/assets/detailed-car-hero.jpg";
 import foamWash from "@/assets/snow-foam-wash.jpg.asset.json";
-import interior from "@/assets/interior-care.jpg";
+import interior from "@/assets/interior-clean.jpg.asset.json";
 import paint from "@/assets/paint-correction-work.jpg.asset.json";
 import { QuoteCta } from "@/components/site/quote-cta";
 import { Button } from "@/components/ui/button";
@@ -141,7 +141,7 @@ function Index() {
           <div className="grid gap-5 md:grid-cols-3">
             {[
               { src: foamWash.url, alt: "Snow foam dripping off a black SUV on a driveway during a pre-wash", label: "Hand wash" },
-              { src: interior, alt: "Cream leather car seat with a detailing brush, microfibre cloth and leather cleaner", label: "Interior care" },
+              { src: interior.url, alt: "Freshly cleaned black car interior with spotless seats, dashboard and steering wheel", label: "Interior care" },
               { src: paint.url, alt: "A polishing machine buffing the hood of a white car during paint correction", label: "Paint correction" },
             ].map((g) => (
               <figure key={g.label} className="relative overflow-hidden rounded-2xl shadow-soft">

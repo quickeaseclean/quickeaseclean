@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import interior from "@/assets/interior-care.jpg";
+import interior from "@/assets/interior-clean.jpg.asset.json";
 import { QuoteCta } from "@/components/site/quote-cta";
 import { BUSINESS } from "@/lib/business";
 
@@ -54,8 +54,8 @@ function AboutPage() {
           </div>
           <div className="overflow-hidden rounded-[1.75rem] border border-gold/50 shadow-gold">
             <img
-              src={interior}
-              alt="Cream leather car seat with a detailing brush, microfibre cloth and leather cleaner"
+              src={interior.url}
+              alt="Freshly cleaned black car interior with spotless seats, dashboard and steering wheel"
               width={1280}
               height={960}
               className="aspect-[4/3] w-full object-cover"
