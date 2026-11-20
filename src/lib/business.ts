@@ -10,8 +10,8 @@ export const BUSINESS = {
 
 /** Social media pages shown in the footer. */
 export const SOCIALS = [
-  { name: "Facebook", url: "https://www.facebook.com/quickeaseclean" },
-  { name: "Instagram", url: "https://www.instagram.com/quickeaseclean" },
+  { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61595375120762" },
+  { name: "Instagram", url: "https://www.instagram.com/quickeaseclean/?hl=en" },
   { name: "TikTok", url: "https://www.tiktok.com/@quickeaseclean" },
 ] as const;
 
