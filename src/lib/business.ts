@@ -12,7 +12,7 @@ export const BUSINESS = {
 export const SOCIALS = [
   { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61595375120762" },
   { name: "Instagram", url: "https://www.instagram.com/quickeaseclean/?hl=en" },
-  { name: "TikTok", url: "https://www.tiktok.com/@quickeaseclean" },
+  { name: "TikTok", url: "https://www.tiktok.com/@quick.ease.clean" },
 ] as const;
 
 export type Service = {
